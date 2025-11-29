@@ -1,0 +1,54 @@
+## Ignore arquivos de build e binários
+bin/
+obj/
+out/
+
+## Ignore pacotes NuGet restaurados
+*.nupkg
+*.snupkg
+packages/
+# Se quiser manter o controle de pacotes, comente a linha acima
+
+## Ignore arquivos de configuração locais
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Ignore logs e temporários
+*.log
+*.tlog
+*.tmp
+*.bak
+*.swp
+
+## Ignore arquivos de publicação
+publish/
+*.pubxml
+*.publishproj
+
+## Ignore arquivos gerados pelo Visual Studio
+.vs/
+.vscode/
+*.dbmdl
+*.jfm
+*.pdb
+
+## Ignore arquivos de cache
+project.lock.json
+artifacts/
+
+## Ignore arquivos de sistema
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## Ignore arquivos do MacOS
+.DS_Store
+
+## Ignore arquivos do Linux
+*~
+
+## Ignore arquivos do JetBrains Rider
+.idea/
+*.iml
